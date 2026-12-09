@@ -125,3 +125,80 @@ h2{margin:4px 0 0;color:var(--text);font-size:14px;letter-spacing:-.025em;font-w
 @media(max-width:1050px){.sidebar{width:175px;flex-basis:175px}.main-area{padding:0 18px 28px}.home-grid{grid-template-columns:minmax(0,1.35fr) minmax(220px,.9fr)}.floor-wrap{height:270px}.device-card{gap:6px;padding:10px}.device-card b{font-size:8px}}
 @media(max-width:780px){.sidebar{width:58px;flex-basis:58px;padding:18px 7px}.brand{padding:0 8px 28px;font-size:0}.brand-mark{font-size:14px}.side-label,.nav-item>span:not(.nav-icon),.home-switcher,.sidebar-bottom .connection,.profile>span:not(.profile-avatar){display:none}.nav-item{justify-content:center;padding:0}.nav-icon{font-size:20px}.second-label{display:none}.profile{justify-content:center;padding:5px}.main-area{padding:0 13px 24px}.home-grid{grid-template-columns:1fr}.right-column{grid-template-columns:1fr 1fr;grid-template-rows:auto}.floor-wrap{height:300px}.scenes-card,.climate-card{min-width:0}.thermostat-card{grid-template-columns:1fr 95px 1fr;padding:18px;gap:8px}}
 @media(max-width:560px){.topbar{height:55px;margin-bottom:17px}.breadcrumb{font-size:8px;gap:5px}.search-box{width:32px;padding:0 8px}.search-box input{display:none}.top-actions{gap:5px}.icon-button{width:27px;height:27px}.top-avatar{width:26px;height:26px}.welcome-row,.page-heading{align-items:flex-start}.welcome-row h1{font-size:20px}.subheading{max-width:260px;line-height:1.5}.outline-button{font-size:8px;padding:0 8px}.outline-button span{display:none}.floor-card{padding:12px 9px}.floor-wrap{height:230px}.floor-meta{gap:7px;font-size:7px}.right-column{grid-template-columns:1fr}.scene-list{gap:7px}.scene-button small{font-size:8px}.device-grid{grid-template-columns:1fr}.device-card{padding:11px}.room-layout{grid-template-columns:1fr}.room-hero{min-height:310px}.thermostat-card{grid-template-columns:1fr 70px;gap:10px;padding:16px}.thermo-side{grid-column:1/-1;border-left:0;border-top:1px solid var(--border);padding-top:14px;flex-direction:row;gap:12px}.thermo-side .sun-large{font-size:25px;margin:0}.thermo-side strong{font-size:19px;margin:0}.thermo-side>span:nth-of-type(2){margin:0}.thermo-side small{display:none}.thermometer{grid-column:2;grid-row:1}.thermo-copy{grid-column:1;grid-row:1}.temp-value strong{font-size:37px}.room-climates{padding:14px 12px}.climate-row{grid-template-columns:100px 1fr 48px;gap:8px;font-size:8px}.energy-summary{grid-template-columns:1fr}.metric{padding:12px}.metric strong{font-size:21px}.chart-card{padding:13px 9px}.chart-legend{font-size:7px}.security-grid{grid-template-columns:1fr}.page-heading h1{font-size:23px}}
+
+
+/* DORMER Signature — premium residential interface */
+:root{font-family:Inter,"SF Pro Display",ui-sans-serif,system-ui,sans-serif;background:#f3f1ec;color:#242722}
+.app-shell{max-width:1800px;background:#f3f1ec;--surface:#fbfaf7;--surface-2:#f1efe9;--text:#242722;--muted:#85877e;--border:#e7e3da;--accent:#c5a46d;--shadow:0 12px 34px rgba(42,38,29,.045)}
+.app-shell.dark{background:#111512;--surface:#1a201c;--surface-2:#222923;--text:#f1eee6;--muted:#a1a69b;--border:#303a32;--accent:#d5b477;--shadow:0 16px 40px rgba(0,0,0,.2)}
+.sidebar{width:224px;flex-basis:224px;padding:30px 16px 18px;background:var(--surface)}
+.brand{font-size:17px;letter-spacing:.18em;padding-bottom:43px}
+.brand-mark{width:30px;height:30px;border-radius:10px;background:#252c25;color:#e5c995;box-shadow:none}
+.side-label{font-size:9px;letter-spacing:.19em;color:#a29d91}
+.nav-item{height:44px;border-radius:11px;font-size:11px;gap:14px}
+.nav-item.active{background:#eee8dc;color:#8b6d3e}
+.dark .nav-item.active{background:#3a352b;color:#e6c58e}
+.nav-icon{font-size:19px}
+.home-switcher{padding:12px 9px;border-radius:12px}
+.main-area{padding:0 clamp(18px,3vw,46px) 42px}
+.topbar{height:76px;margin-bottom:30px}
+.breadcrumb{font-size:11px}
+.search-box{height:37px;width:205px;border-radius:11px;background:var(--surface-2)}
+.search-box input{font-size:10px}
+.icon-button{width:36px;height:36px;border-radius:11px}
+.top-avatar{width:36px;height:36px}
+h1{font-size:clamp(27px,2.3vw,36px);font-weight:620;letter-spacing:-.055em}
+h2{font-size:15px;font-weight:650;letter-spacing:-.035em}
+.eyebrow{font-size:9px;letter-spacing:.18em;color:#a18c68}
+.subheading{font-size:11px;line-height:1.65}
+.outline-button{height:38px;border-radius:11px;padding:0 15px;font-size:10px}
+.card{border-radius:17px;box-shadow:0 14px 38px rgba(45,40,29,.045);border-color:var(--border)}
+.home-grid{gap:18px;grid-template-columns:minmax(0,1.7fr) minmax(260px,.82fr)}
+.floor-card{padding:21px 21px 14px}
+.floor-wrap{height:clamp(300px,31vw,410px)}
+.floor-meta{font-size:9px;gap:18px}
+.floor-footer{font-size:9px;padding-top:12px}
+.right-column{gap:18px}
+.scenes-card,.climate-card{padding:20px 18px}
+.scene-list{gap:7px;margin-top:18px}
+.scene-button{padding:10px 3px 9px;border-radius:11px}
+.scene-button span{width:30px;height:30px;border-radius:9px}
+.scene-button small{font-size:8px;font-weight:600}
+.scene-button.selected{background:#eee6d8;border-color:#d5c19c;color:#876b3f}
+.dark .scene-button.selected{background:#40382a;border-color:#816c49;color:#e8c98f}
+.scene-feedback{font-size:9px;margin-top:12px}
+.climate-summary strong{font-size:32px}
+.climate-summary small,.weather-caption{font-size:9px}
+.forecast{margin-top:15px;padding-top:12px}
+.forecast small{font-size:8px}.forecast strong{font-size:9px}
+.devices-section{margin-top:24px}
+.device-grid{gap:14px;margin-top:13px}
+.device-card{padding:16px;gap:12px;border-radius:15px}
+.device-icon{width:38px;height:38px;border-radius:12px}
+.device-card b{font-size:10px}.device-card small{font-size:8px}
+.device-card>strong{font-size:15px}
+.page-heading{margin-bottom:25px}
+.page-heading h1{font-size:32px}
+.room-layout{gap:18px}
+.room-hero,.control-card{border-radius:17px;padding:23px}
+.device-row{padding:18px 0}
+.device-row b{font-size:11px}.device-row small{font-size:9px}
+.switch{width:38px;height:22px}.switch i:before{width:14px;height:14px}.switch input:checked+i:before{transform:translateX(16px)}
+.thermostat-card{border-radius:18px;padding:30px;min-height:330px}
+.temp-value strong{font-size:54px}
+.metric{padding:21px;border-radius:16px}
+.metric small{font-size:9px}.metric strong{font-size:29px}
+.chart-card,.room-climates{padding:23px;border-radius:17px}
+.security-card{padding:24px;border-radius:17px}
+button{transition:transform .18s ease,background-color .18s ease,border-color .18s ease,box-shadow .18s ease}
+button:active{transform:scale(.975)}
+.nav-item:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #b89b69;outline-offset:3px}
+.dark .floorplan{filter:brightness(.7) saturate(.7)}
+.dark .floor-card,.dark .scenes-card,.dark .climate-card,.dark .device-card,.dark .room-hero,.dark .control-card,.dark .thermostat-card,.dark .room-climates,.dark .metric,.dark .chart-card,.dark .security-card{background:var(--surface);border-color:var(--border)}
+.dark .device-icon.sun,.dark .device-icon.bulb{background:#3b3325;color:#e3bd79}
+.dark .device-icon.plug{background:#243b35;color:#83c2ae}
+.dark .round-device.orange{background:#3b3325}.dark .round-device.blue{background:#253642}.dark .round-device.purple{background:#352d40}.dark .round-device.green{background:#29392c}
+@media(max-width:1050px){.sidebar{width:190px;flex-basis:190px}.floor-wrap{height:300px}}
+@media(max-width:780px){.sidebar{width:62px;flex-basis:62px}.main-area{padding:0 16px 28px}.floor-wrap{height:300px}}
+@media(max-width:560px){.topbar{height:60px;margin-bottom:20px}.main-area{padding:0 12px 24px}.welcome-row h1{font-size:23px}.floor-wrap{height:235px}.card{border-radius:14px}.floor-card{padding:15px 11px}.right-column{gap:12px}.device-card{padding:13px}.thermostat-card{padding:17px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
