@@ -5,6 +5,11 @@ const crumb = document.querySelector("#crumbCurrent");
 const toast = document.querySelector("#toast");
 let toastTimer;
 
+const savedTheme = localStorage.getItem('dormer-theme');
+if (savedTheme === 'dark') shell.classList.add('dark');
+const dateLabel = document.querySelector('.welcome-row .eyebrow');
+if (dateLabel) dateLabel.innerHTML = `<span class="sun-small">✦</span> ${new Intl.DateTimeFormat(undefined,{weekday:'long',month:'long',day:'numeric'}).format(new Date()).toUpperCase()}`;
+
 function notify(message) {
   toast.textContent = message;
   toast.classList.add("show");
@@ -29,6 +34,7 @@ document.querySelectorAll("[data-view-link]").forEach(button => {
 
 document.querySelector("#themeToggle").addEventListener("click", () => {
   shell.classList.toggle("dark");
+  localStorage.setItem('dormer-theme', shell.classList.contains('dark') ? 'dark' : 'light');
   notify(shell.classList.contains("dark") ? "Dark theme enabled" : "Light theme enabled");
 });
 
