@@ -39,127 +39,92 @@
     </header>
 
     <section class="view active" id="view-home">
-      <div class="welcome-row">
-        <div><div class="eyebrow"><span class="sun-small">✦</span> THURSDAY, NOVEMBER 12, 2026</div><h1>Good evening, Maya <span>✦</span></h1><p class="subheading">Your home is looking comfortable. Here's what's happening today.</p></div>
-        <button class="outline-button" id="quickActions">＋ <span>Quick actions</span></button>
+      <div class="premium-welcome">
+        <div>
+          <div class="eyebrow"><span class="sun-small">✦</span> YOUR PRIVATE RESIDENCE</div>
+          <h1>Good evening, Maya.</h1>
+          <p class="subheading">A quieter, more comfortable home starts here.</p>
+        </div>
+        <div class="welcome-meta"><span class="live-pulse"></span><span>HOME STATUS</span><strong>Everything is in balance</strong></div>
       </div>
 
-      <div class="home-grid">
-        <section class="floor-card card">
-          <div class="section-heading"><div><span class="eyebrow">YOUR SPACE</span><h2>Home overview</h2></div><button class="subtle-button" data-view-link="rooms">Explore rooms ↗</button></div>
-          <div class="floor-meta"><span><i class="legend-dot green"></i> 5 rooms connected</span><span><i class="legend-dot orange"></i> 12 devices active</span><span class="floor-zoom">⌕ &nbsp; 100%</span></div>
-          <div class="floor-wrap">
-            <svg class="floorplan" viewBox="0 0 760 440" role="img" aria-label="Isometric floor plan of a smart home with living room, kitchen, bedroom, bathroom and solar panels">
-              <defs>
-                <linearGradient id="floorA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9f7ef"/><stop offset="1" stop-color="#e4e8df"/></linearGradient>
-                <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fdfcf7"/><stop offset="1" stop-color="#c9d2ca"/></linearGradient>
-                <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9cc6c9"/><stop offset="1" stop-color="#dce9df"/></linearGradient>
-                <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="8"/></filter>
-              </defs>
-              <ellipse cx="370" cy="360" rx="315" ry="38" fill="#849b86" opacity=".17" filter="url(#shadow)"/>
-              <!-- ground garden -->
-              <path d="M50 250 360 65 705 255 390 438Z" fill="#dfe8d7" opacity=".7"/>
-              <path d="M70 246 365 78 680 254 383 420Z" fill="#e9eee4"/>
-              <!-- house base -->
-              <path d="M112 238 376 85 645 238 380 395Z" fill="#aebcb0" opacity=".65"/>
-              <path d="M112 220 376 68 645 220 380 372Z" fill="#f8f7ef" stroke="#65746c" stroke-width="3"/>
-              <!-- room floor areas -->
-              <path d="M126 218 273 133 405 209 258 295Z" fill="#eee7d9" stroke="#c4c7bc" stroke-width="2"/>
-              <path d="M273 133 376 74 510 151 405 209Z" fill="#e9e4d4" stroke="#c4c7bc" stroke-width="2"/>
-              <path d="M258 295 405 209 530 282 383 368Z" fill="#e7e9dc" stroke="#c4c7bc" stroke-width="2"/>
-              <path d="M405 209 510 151 631 221 530 282Z" fill="#e8e3d5" stroke="#c4c7bc" stroke-width="2"/>
-              <path d="M126 218 258 295 258 323 126 246Z" fill="#d0d8cd"/>
-              <path d="M258 295 383 368 383 395 258 323Z" fill="#b9c8ba"/>
-              <path d="M383 368 530 282 530 309 383 395Z" fill="#c3d0c3"/>
-              <path d="M530 282 631 221 631 248 530 309Z" fill="#b5c4b9"/>
-              <!-- outer walls -->
-              <path d="M112 220 112 195 376 42 376 68Z" fill="#9aaf9d" stroke="#6e8075" stroke-width="2"/>
-              <path d="M376 68 376 42 645 195 645 220Z" fill="#b9c8bc" stroke="#6e8075" stroke-width="2"/>
-              <path d="M112 220 126 228 126 205 112 195Z" fill="#d9e0d5"/>
-              <!-- partitions -->
-              <path d="M273 133 273 245 258 254 258 142Z" fill="url(#wall)" stroke="#aeb8ae" stroke-width="2"/>
-              <path d="M405 209 405 290 390 299 390 218Z" fill="url(#wall)" stroke="#aeb8ae" stroke-width="2"/>
-              <path d="M510 151 510 229 495 238 495 160Z" fill="url(#wall)" stroke="#aeb8ae" stroke-width="2"/>
-              <path d="M258 295 258 323 273 315 273 286Z" fill="#a9b8aa"/>
-              <path d="M405 209 420 201 420 282 405 290Z" fill="#d4d9ce"/>
-              <!-- windows -->
-              <path d="M148 199 226 154 226 166 148 211Z" fill="url(#glass)" stroke="#91aaa3" stroke-width="2"/>
-              <path d="M432 100 500 139 500 151 432 112Z" fill="url(#glass)" stroke="#91aaa3" stroke-width="2"/>
-              <path d="M546 211 602 179 602 192 546 224Z" fill="url(#glass)" stroke="#91aaa3" stroke-width="2"/>
-              <!-- living room furniture -->
-              <path d="M160 211 208 184 258 213 210 241Z" fill="#c9d5c6" stroke="#9aa99a" stroke-width="2"/>
-              <path d="M160 211 160 229 210 258 210 241Z" fill="#9eafa0"/>
-              <path d="M210 241 258 213 258 231 210 258Z" fill="#aebcae"/>
-              <path d="M177 194 210 175 245 195 212 215Z" fill="#f1d5b6" stroke="#c9ae91" stroke-width="2"/>
-              <path d="M177 194 177 205 212 225 212 215Z" fill="#d2b99c"/>
-              <path d="M212 215 245 195 245 206 212 225Z" fill="#c7ad8f"/>
-              <path d="M137 247 159 234 185 249 163 262Z" fill="#b7c9b2"/>
-              <!-- kitchen counters -->
-              <path d="M300 145 354 114 399 140 345 172Z" fill="#c4bda9" stroke="#9f9b8b" stroke-width="2"/>
-              <path d="M300 145 300 157 345 183 345 172Z" fill="#a69f8f"/>
-              <path d="M345 172 399 140 399 152 345 183Z" fill="#b2aa98"/>
-              <path d="M315 143 346 125 370 139 339 157Z" fill="#e5e0d3"/>
-              <path d="M315 143 339 157 339 162 315 148Z" fill="#b9b5a8"/>
-              <path d="M368 177 393 163 414 175 389 190Z" fill="#e4dfd1"/>
-              <!-- bedroom -->
-              <path d="M435 236 481 209 526 235 480 263Z" fill="#c5d5d7" stroke="#a2b7b6" stroke-width="2"/>
-              <path d="M435 236 435 260 480 286 480 263Z" fill="#a6c0c1"/>
-              <path d="M480 263 526 235 526 259 480 286Z" fill="#8faeb0"/>
-              <path d="M447 233 480 214 513 233 480 252Z" fill="#f4f1e8"/>
-              <path d="M454 230 480 215 495 224 469 239Z" fill="#fffdf4"/>
-              <!-- bathroom -->
-              <path d="M540 244 574 224 613 246 579 267Z" fill="#d5e5e2" stroke="#a6c2bf" stroke-width="2"/>
-              <ellipse cx="578" cy="242" rx="15" ry="9" fill="#f8f8f2" stroke="#b4c9c4" stroke-width="2"/>
-              <path d="M560 266 582 253 602 264 580 277Z" fill="#f7f6ee"/>
-              <!-- dining table -->
-              <path d="M324 249 365 225 409 250 368 274Z" fill="#d2b38e" stroke="#b49470" stroke-width="2"/>
-              <path d="M324 249 324 258 368 283 368 274Z" fill="#b89570"/>
-              <path d="M368 274 409 250 409 259 368 283Z" fill="#a98461"/>
-              <circle cx="343" cy="234" r="7" fill="#e4e9d5"/><circle cx="384" cy="257" r="7" fill="#e4e9d5"/>
-              <!-- room markers -->
-              <g class="room-hotspot" data-room="Living room" tabindex="0" role="button"><circle cx="204" cy="264" r="12"/><text x="204" y="267">L</text></g>
-              <g class="room-hotspot" data-room="Kitchen & dining" tabindex="0" role="button"><circle cx="363" cy="194" r="12"/><text x="363" y="197">K</text></g>
-              <g class="room-hotspot" data-room="Bedroom" tabindex="0" role="button"><circle cx="479" cy="293" r="12"/><text x="479" y="296">B</text></g>
-              <!-- garden trees -->
-              <g><path d="M78 252v42" stroke="#9b7955" stroke-width="5"/><circle cx="78" cy="244" r="23" fill="#9fc38c"/><circle cx="70" cy="236" r="12" fill="#b4d2a0"/></g>
-              <g><path d="M610 310v38" stroke="#9b7955" stroke-width="5"/><circle cx="610" cy="300" r="22" fill="#a7c997"/><circle cx="602" cy="292" r="12" fill="#bed9a8"/></g>
-              <g><path d="M555 115v34" stroke="#9b7955" stroke-width="4"/><circle cx="555" cy="106" r="19" fill="#a8c997"/></g>
-              <!-- solar panels -->
-              <g transform="translate(584 130)"><path d="M0 28 90 80 90 17 0 -35Z" fill="#456e8a" stroke="#718b9b" stroke-width="2"/><path d="M30 -18v62M60 0v62M0 -4 90 48M0 17 90 69" stroke="#a7c3d0" stroke-width="2" opacity=".9"/><path d="M0 28 90 80" stroke="#263e52" stroke-width="3"/></g>
-            </svg>
+      <section class="premium-hero">
+        <div class="hero-photo">
+          <div class="hero-photo-overlay"></div>
+          <div class="hero-topline"><span class="glass-pill"><i class="live-pulse"></i> RESIDENCE ONLINE</span><span class="hero-weather">BERLIN <b>☀ 21°</b></span></div>
+          <div class="hero-copy">
+            <span class="hero-kicker">MAPLE RESIDENCE · BERLIN</span>
+            <h2>Thoughtfully<br>in tune with you.</h2>
+            <p>Your spaces, comfort and security — beautifully connected.</p>
+            <button class="hero-cta" data-view-link="rooms">Explore your rooms <span>↗</span></button>
           </div>
-          <div class="floor-footer"><span>⌖ &nbsp; Interactive floor plan</span><button id="viewFloor">View floor plan ↗</button></div>
-        </section>
-
-        <section class="right-column">
-          <div class="scenes-card card">
-            <div class="section-heading"><div><span class="eyebrow">ONE TAP CONTROL</span><h2>Scenes</h2></div><button class="dots-button" aria-label="Scene options">···</button></div>
-            <div class="scene-list">
-              <button class="scene-button" data-scene="Away"><span>↗</span><small>Away</small></button>
-              <button class="scene-button" data-scene="Morning"><span>☀</span><small>Morning</small></button>
-              <button class="scene-button selected" data-scene="Relax"><span>☼</span><small>Relax</small></button>
-              <button class="scene-button" data-scene="Movie"><span>▻</span><small>Movie</small></button>
-              <button class="scene-button" data-scene="Night"><span>☾</span><small>Night</small></button>
-            </div>
-            <p class="scene-feedback" id="sceneFeedback">Relax scene is active</p>
+          <div class="hero-stats">
+            <div><span>INDOOR CLIMATE</span><strong>21.5° <small>C</small></strong></div>
+            <div><span>ENERGY TODAY</span><strong>8.2 <small>kWh</small></strong></div>
+            <div><span>CONNECTED DEVICES</span><strong>12 <small>online</small></strong></div>
           </div>
-          <div class="climate-card card">
-            <div class="section-heading"><div><span class="eyebrow">INDOOR COMFORT</span><h2>Climate</h2></div><button class="subtle-button" data-view-link="climate">Details ↗</button></div>
-            <div class="climate-summary"><div><strong id="homeTemp">20.7°</strong><small>Living room</small></div><div class="weather-icon">☀<small>21.5°</small></div></div>
-            <div class="weather-caption">Partly cloudy <span>Feels like 20°</span></div>
-            <div class="forecast"><div><small>NOW</small><b>☀</b><strong>20°</strong></div><div><small>15:00</small><b>⛅</b><strong>21°</strong></div><div><small>16:00</small><b>☀</b><strong>22°</strong></div><div><small>17:00</small><b>☀</b><strong>21°</strong></div></div>
-          </div>
-        </section>
-      </div>
-
-      <section class="devices-section">
-        <div class="section-heading"><div><span class="eyebrow">CONNECTED DEVICES</span><h2>Energy use <span class="muted-inline">· Today</span></h2></div><button class="subtle-button" data-view-link="energy">View analytics ↗</button></div>
-        <div class="device-grid">
-          <div class="device-card card"><span class="device-icon sun">☼</span><div><b>Solar panels</b><small>Generating power</small></div><strong>2.4 <small>kW</small></strong></div>
-          <div class="device-card card"><span class="device-icon bulb">◉</span><div><b>Smart lighting</b><small>6 lights switched on</small></div><strong>0.4 <small>kW</small></strong></div>
-          <div class="device-card card"><span class="device-icon plug">ϟ</span><div><b>Home consumption</b><small>Live usage</small></div><strong>1.2 <small>kW</small></strong></div>
         </div>
       </section>
+
+      <div class="premium-section-head">
+        <div><span class="eyebrow">YOUR HOME, AT A GLANCE</span><h2>Spaces & rooms</h2></div>
+        <button class="text-link" data-view-link="rooms">All rooms ↗</button>
+      </div>
+      <div class="premium-rooms">
+        <button class="premium-room living-room" data-room-card="Living room">
+          <span class="room-photo living-photo"></span><span class="room-card-content"><small>01 · LIVING</small><b>Living room</b><em>21.5° · 3 devices</em></span><span class="room-arrow">↗</span>
+        </button>
+        <button class="premium-room kitchen-room" data-room-card="Kitchen & dining">
+          <span class="room-photo kitchen-photo"></span><span class="room-card-content"><small>02 · DINING</small><b>Kitchen & dining</b><em>22.1° · 4 devices</em></span><span class="room-arrow">↗</span>
+        </button>
+        <button class="premium-room bedroom-room" data-room-card="Bedroom">
+          <span class="room-photo bedroom-photo"></span><span class="room-card-content"><small>03 · PRIVATE</small><b>Bedroom</b><em>19.8° · 2 devices</em></span><span class="room-arrow">↗</span>
+        </button>
+        <button class="premium-room garden-room" data-room-card="Garden">
+          <span class="room-photo garden-photo"></span><span class="room-card-content"><small>04 · OUTDOOR</small><b>Garden</b><em>Outdoor · 3 devices</em></span><span class="room-arrow">↗</span>
+        </button>
+      </div>
+
+      <div class="premium-lower-grid">
+        <section class="premium-panel">
+          <div class="premium-section-head compact"><div><span class="eyebrow">SET THE ATMOSPHERE</span><h2>Home scenes</h2></div><span class="quiet-caption">One touch, whole-home comfort</span></div>
+          <div class="premium-scenes">
+            <button class="premium-scene" data-scene="Morning"><span>☼</span><b>Morning</b><small>Bright & energised</small></button>
+            <button class="premium-scene selected" data-scene="Relax"><span>◒</span><b>Relax</b><small>Warm & balanced</small></button>
+            <button class="premium-scene" data-scene="Movie"><span>▰</span><b>Movie</b><small>Lights down low</small></button>
+            <button class="premium-scene" data-scene="Night"><span>☾</span><b>Good night</b><small>Restful & secure</small></button>
+            <button class="premium-scene" data-scene="Away"><span>↗</span><b>Away</b><small>Energy saving</small></button>
+          </div>
+          <p class="premium-feedback" id="sceneFeedback">Relax scene is active · Your preferred ambience is selected.</p>
+        </section>
+        <section class="premium-panel comfort-panel">
+          <div class="premium-section-head compact"><div><span class="eyebrow">INDOOR ENVIRONMENT</span><h2>Comfort, naturally.</h2></div><button class="text-link" data-view-link="climate">Adjust ↗</button></div>
+          <div class="comfort-reading"><strong id="homeTemp">20.7°</strong><span>Living room temperature</span><i>● Within your comfort range</i></div>
+          <div class="comfort-bottom"><span><b>48%</b><small>Humidity</small></span><span><b>Good</b><small>Air quality</small></span><span><b>Auto</b><small>Climate mode</small></span></div>
+        </section>
+      </div>
+
+      <div class="premium-section-head energy-head">
+        <div><span class="eyebrow">CONSCIOUS LIVING</span><h2>Energy at a glance</h2></div>
+        <button class="text-link" data-view-link="energy">View insights ↗</button>
+      </div>
+      <div class="premium-energy">
+        <div class="energy-tile"><span class="energy-symbol">↗</span><small>GENERATED TODAY</small><strong>12.8 <i>kWh</i></strong><em>Solar production</em></div>
+        <div class="energy-tile"><span class="energy-symbol blue-energy">⌁</span><small>USED TODAY</small><strong>8.2 <i>kWh</i></strong><em>Home consumption</em></div>
+        <div class="energy-tile"><span class="energy-symbol green-energy">✧</span><small>ENERGY INDEPENDENCE</small><strong>68 <i>%</i></strong><em>From your own generation</em></div>
+        <div class="energy-tile"><span class="energy-symbol">€</span><small>ESTIMATED SAVINGS</small><strong>3.42 <i>€</i></strong><em>Today vs grid power</em></div>
+      </div>
+
+      <div class="premium-section-head devices-head">
+        <div><span class="eyebrow">AT YOUR FINGERTIPS</span><h2>Device controls</h2></div>
+        <button class="text-link" data-view-link="rooms">Manage devices ↗</button>
+      </div>
+      <div class="premium-device-list">
+        <div class="premium-device"><span class="premium-device-icon">☼</span><span><b>Ambient lighting</b><small>Living room · Warm white</small></span><strong>80%</strong><label class="switch"><input type="checkbox" checked data-device="Ambient lighting"><i></i></label></div>
+        <div class="premium-device"><span class="premium-device-icon">❄</span><span><b>Climate system</b><small>Whole home · Auto mode</small></span><strong>21.5°</strong><label class="switch"><input type="checkbox" checked data-device="Climate system"><i></i></label></div>
+        <div class="premium-device"><span class="premium-device-icon">▤</span><span><b>Motorised shades</b><small>Living room · Daylight mode</small></span><strong>65%</strong><label class="switch"><input type="checkbox" checked data-device="Motorised shades"><i></i></label></div>
+        <div class="premium-device"><span class="premium-device-icon">⌂</span><span><b>Entry security</b><small>Front door · Protected</small></span><strong>Secure</strong><label class="switch"><input type="checkbox" checked data-device="Entry security"><i></i></label></div>
+      </div>
     </section>
 
     <section class="view" id="view-rooms">
