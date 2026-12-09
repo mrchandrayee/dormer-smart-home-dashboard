@@ -38,17 +38,25 @@ document.querySelector("#themeToggle").addEventListener("click", () => {
   notify(shell.classList.contains("dark") ? "Dark theme enabled" : "Light theme enabled");
 });
 
-document.querySelectorAll(".scene-button").forEach(button => {
+document.querySelectorAll("[data-scene]").forEach(button => {
   button.addEventListener("click", () => {
-    document.querySelectorAll(".scene-button").forEach(item => item.classList.toggle("selected", item === button));
-    document.querySelector("#sceneFeedback").textContent = `${button.dataset.scene} scene is active`;
-    notify(`${button.dataset.scene} scene activated`);
+    document.querySelectorAll("[data-scene]").forEach(item => item.classList.toggle("selected", item === button));
     const scene = button.dataset.scene;
-    if (scene === "Night" || scene === "Movie" || scene === "Away") {
-      document.querySelectorAll('[data-device="Ceiling lights"],[data-device="Counter lights"]').forEach(input => input.checked = false);
-    } else {
-      document.querySelector('[data-device="Ceiling lights"]').checked = true;
-    }
+    const feedback = document.querySelector("#sceneFeedback");
+    if (feedback) feedback.textContent = scene + " scene is active · Your home ambience has been updated.";
+    notify(scene + " scene activated");
+    const lightsOff = scene === "Night" || scene === "Movie" || scene === "Away";
+    document.querySelectorAll('[data-device="Ceiling lights"],[data-device="Counter lights"],[data-device="Ambient lighting"]').forEach(input => input.checked = !lightsOff);
+  });
+});
+
+
+document.querySelectorAll("[data-room-card]").forEach(card => {
+  card.addEventListener("click", () => {
+    const room = card.dataset.roomCard;
+    document.querySelector("#roomTitle").textContent = room;
+    showView("rooms");
+    notify(room + " selected");
   });
 });
 
